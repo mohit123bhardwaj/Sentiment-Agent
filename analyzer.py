@@ -69,3 +69,4 @@ class SimpleSentimentAnalyzer:
             "neutral_words": neutral_words[:5],
             "detailed": detailed,
         }
+
